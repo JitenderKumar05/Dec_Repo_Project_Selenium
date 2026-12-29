@@ -13,6 +13,7 @@ public class TestOne extends Base {
 	@Test
 	public void Testone() throws IOException, InterruptedException {
 		System.out.println("Test One");
+		System.out.println("This is automation Testing");
 		driver = initializeDriver();
 		driver.get("https://tutorialsninja.com/demo/");
 		
